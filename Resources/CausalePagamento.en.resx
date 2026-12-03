@@ -27,9 +27,6 @@
   <data name="E" xml:space="preserve">
     <value>Issuing of bill protests by municipal secretaries</value>
   </data>
-  <data name="F" xml:space="preserve">
-    <value>Compensations paid to honorary justices of the peace and honorary deputy prosecutors</value>
-  </data>
   <data name="G" xml:space="preserve">
     <value>Compensations paid for the termination of professional sports activity</value>
   </data>
@@ -98,15 +95,6 @@
   </data>
   <data name="ZO" xml:space="preserve">
     <value>Title different from the previous ones</value>
-  </data>
-  <data name="J" xml:space="preserve">
-    <value>Compensations paid to occasional truffle collectors not identified for VAT purposes, in relation to truffle sales</value>
-  </data>
-  <data name="K" xml:space="preserve">
-    <value>Universal civil service allowances referred to in art. 16 of Legislative Decree No. 40 of 6 March 2017</value>
-  </data>
-  <data name="V2" xml:space="preserve">
-    <value>Income derived from non-habitually performed services provided by door-to-door direct sales representatives</value>
   </data>
   <data name="Z" xml:space="preserve">
     <value>Title different from the previous ones</value>

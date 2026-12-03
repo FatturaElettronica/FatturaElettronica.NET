@@ -105,15 +105,6 @@ namespace FatturaElettronica.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to indennità corrisposte ai giudici onorari di pace e ai vice procuratori onorari.
-        /// </summary>
-        public static string F {
-            get {
-                return ResourceManager.GetString("F", resourceCulture);
-            }
-        }
-        
-        /// <summary>
         ///   Looks up a localized string similar to indennità corrisposte per la cessazione di attività sportiva professionale.
         /// </summary>
         public static string G {
@@ -137,24 +128,6 @@ namespace FatturaElettronica.Resources {
         public static string I {
             get {
                 return ResourceManager.GetString("I", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to compensi corrisposti ai raccoglitori occasionali di tartufi non identificati ai fini dell’imposta sul valore aggiunto, in relazione alla cessione di tartufi.
-        /// </summary>
-        public static string J {
-            get {
-                return ResourceManager.GetString("J", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to assegni di servizio civile universale di cui all’art.16 del D.lgs. n. 40 del 6 marzo 2017.
-        /// </summary>
-        public static string K {
-            get {
-                return ResourceManager.GetString("K", resourceCulture);
             }
         }
         
@@ -299,15 +272,6 @@ namespace FatturaElettronica.Resources {
         public static string V1 {
             get {
                 return ResourceManager.GetString("V1", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to redditi derivanti dalle prestazioni non esercitate abitualmente rese dagli incaricati alla vendita diretta a domicilio.
-        /// </summary>
-        public static string V2 {
-            get {
-                return ResourceManager.GetString("V2", resourceCulture);
             }
         }
         

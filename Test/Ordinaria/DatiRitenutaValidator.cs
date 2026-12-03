@@ -1,4 +1,5 @@
-﻿using Microsoft.VisualStudio.TestTools.UnitTesting;
+﻿using FluentValidation.TestHelper;
+using Microsoft.VisualStudio.TestTools.UnitTesting;
 using FatturaElettronica.Ordinaria.FatturaElettronicaBody.DatiGenerali;
 using FatturaElettronica.Tabelle;
 
@@ -29,6 +30,24 @@ namespace FatturaElettronica.Test.Ordinaria
         public void CausalePagamentoOnlyAcceptsTableValues()
         {
             AssertOnlyAcceptsTableValues<CausalePagamento>(x => x.CausalePagamento);
+        }
+
+        [TestMethod]
+        [DataRow("F")]
+        [DataRow("J")]
+        [DataRow("K")]
+        [DataRow("V2")]
+        public void CausalePagamentoRejectsCodesNotInSchema(string codice)
+        {
+            Challenge.CausalePagamento = codice;
+            Validator.TestValidate(Challenge).ShouldHaveValidationErrorFor(x => x.CausalePagamento);
+        }
+
+        [TestMethod]
+        public void CausalePagamentoAcceptsZ()
+        {
+            Challenge.CausalePagamento = "Z";
+            Validator.TestValidate(Challenge).ShouldNotHaveValidationErrorFor(x => x.CausalePagamento);
         }
         
         [TestMethod]

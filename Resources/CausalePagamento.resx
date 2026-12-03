@@ -33,9 +33,6 @@
   <data name="E" xml:space="preserve">
     <value>levata di protesti cambiari da parte dei segretari comunali</value>
   </data>
-  <data name="F" xml:space="preserve">
-    <value>indennità corrisposte ai giudici onorari di pace e ai vice procuratori onorari</value>
-  </data>
   <data name="G" xml:space="preserve">
     <value>indennità corrisposte per la cessazione di attività sportiva professionale</value>
   </data>
@@ -105,20 +102,7 @@
   <data name="ZO" xml:space="preserve">
     <value>titolo diverso dai precedenti</value>
   </data>
-  <data name="J" xml:space="preserve">
-    <value>compensi corrisposti ai raccoglitori occasionali di tartufi non identificati ai fini dell’imposta sul valore aggiunto, in relazione alla cessione di tartufi</value>
-    <comment>Valori accettati nel periodo transitorio tra specifiche v1.5 e v1.6 - verranno rimossi</comment>
-  </data>
-  <data name="K" xml:space="preserve">
-    <value>assegni di servizio civile universale di cui all’art.16 del D.lgs. n. 40 del 6 marzo 2017</value>
-    <comment>Valori accettati nel periodo transitorio tra specifiche v1.5 e v1.6 - verranno rimossi</comment>
-  </data>
-  <data name="V2" xml:space="preserve">
-    <value>redditi derivanti dalle prestazioni non esercitate abitualmente rese dagli incaricati alla vendita diretta a domicilio</value>
-    <comment>Valori accettati nel periodo transitorio tra specifiche v1.5 e v1.6 - verranno rimossi</comment>
-  </data>
   <data name="Z" xml:space="preserve">
     <value>titolo diverso dai precedenti</value>
-    <comment>Valori accettati nel periodo transitorio tra specifiche v1.5 e v1.6 - verranno rimossi</comment>
   </data>
 </root>

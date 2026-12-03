@@ -26,9 +26,6 @@
   <data name="E" xml:space="preserve">
     <value>Erhebung von Wechselprotesten durch Gemeindesekretäre</value>
   </data>
-  <data name="F" xml:space="preserve">
-    <value>Entschädigungen, die an ehrenamtliche Friedensrichter und ehrenamtliche Staatsanwälte gezahlt werden</value>
-  </data>
   <data name="G" xml:space="preserve">
     <value>Entschädigungen, die für die Beendigung der beruflichen sportlichen Tätigkeit gezahlt werden</value>
   </data>
@@ -97,15 +94,6 @@
   </data>
   <data name="ZO" xml:space="preserve">
     <value>anderer Titel als die vorhergehenden</value>
-  </data>
-  <data name="J" xml:space="preserve">
-    <value>Vergütungen, die an gelegentliche Trüffelsammler gezahlt werden, die nicht für die Mehrwertsteuer registriert sind, im Zusammenhang mit dem Verkauf von Trüffeln</value>
-  </data>
-  <data name="K" xml:space="preserve">
-    <value>Zivildienstvergütungen gemäß Art. 16 des Gesetzesdekrets Nr. 40 vom 6. März 2017</value>
-  </data>
-  <data name="V2" xml:space="preserve">
-    <value>Einkünfte aus nicht regelmäßig ausgeübten Leistungen, die von Beauftragten für den Direktvertrieb an der Haustür erbracht werden</value>
   </data>
   <data name="Z" xml:space="preserve">
     <value>anderer Titel als die vorhergehenden</value>
