@@ -2,13 +2,17 @@
 
 ## In Development
 
+## Stable
+
+### v 4.1.0
+
+Released on December 3, 2026
+
 - new: supporto per le specifiche tecniche v1.10 (utilizzabili dall'11 gennaio 2027): nuovo regime fiscale RF21 (regime forfetario art. 86 D.Lgs. 117/2017).
 - chore: descrizioni dei regimi fiscali aggiornate ai riferimenti normativi delle specifiche v1.10 (D.Lgs. 10/2026, D.Lgs. 33/2025, D.Lgs. 117/2026).
 - fix: tabella `CausalePagamento` allineata allo schema ufficiale: rimossi i codici F, J, K e V2, non previsti dallo schema e quindi scartati dallo SdI (J, K e V2 erano stati mantenuti per il periodo transitorio delle specifiche v1.6, [#259][259], [#317][317]).
 
 [317]: https://github.com/FatturaElettronica/FatturaElettronica.NET/issues/317
-
-## Stable
 
 ### v 4.0.9
 
