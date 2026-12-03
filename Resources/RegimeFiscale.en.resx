@@ -22,57 +22,60 @@
     <value>Ordinary</value>
   </data>
   <data name="RF02" xml:space="preserve">
-    <value>Minimum taxpayers (Art. 1, section 96-117, Italian Law 244/07)</value>
+    <value>Minimum taxpayers (Art. 1, section 96-117, Italian Law 244/2007)</value>
   </data>
   <data name="RF04" xml:space="preserve">
-    <value>Agriculture and connected activities and fishing (Arts. 34 and 34-bis, Italian Presidential Decree 633/72)</value>
+    <value>Agricultural producers; connected agricultural activities (Arts. 133 and 135, Italian Legislative Decree 10/2026)</value>
   </data>
   <data name="RF05" xml:space="preserve">
-    <value>Sale of salts and tobaccos (Art. 74, section 1, Italian Presidential Decree 633/72)</value>
+    <value>Sale of salts and tobaccos (Art. 139, section 1, letter a), Italian Legislative Decree 10/2026)</value>
   </data>
   <data name="RF06" xml:space="preserve">
-    <value>Match sales (Art. 74, section 1, Italian Presidential Decree 633/72)</value>
+    <value>Match sales</value>
   </data>
   <data name="RF07" xml:space="preserve">
-    <value>Publishing (Art. 74, section 1, Italian Presidential Decree 633/72)</value>
+    <value>Publishing (Art. 139, section 1, letter b), Italian Legislative Decree 10/2026)</value>
   </data>
   <data name="RF08" xml:space="preserve">
-    <value>Management of public telephone services (Art. 74, section 1, Italian Presidential Decree 633/72)</value>
+    <value>Telephony/telecommunications (Art. 139, section 1, letter c), Italian Legislative Decree 10/2026)</value>
   </data>
   <data name="RF09" xml:space="preserve">
-    <value>Resale of public transport and parking documents (Art. 74, section 1, Italian Presidential Decree 633/72)</value>
+    <value>Resale of travel and parking documents (Art. 139, section 1, letter d), Italian Legislative Decree 10/2026)</value>
   </data>
   <data name="RF10" xml:space="preserve">
-    <value>Entertainment, gaming and other activities referred to by the tariff attached to Italian Presidential Decree 640/72 (Art. 74, section 6, Italian Presidential Decree 633/72)</value>
+    <value>Entertainment, gaming and other activities (Art. 139, section 6, Italian Legislative Decree 10/2026)</value>
   </data>
   <data name="RF11" xml:space="preserve">
-    <value>Travel and tourism agencies (Art. 74-ter, Italian Presidential Decree 633/72)</value>
+    <value>Travel and tourism agencies (Art. 141, Italian Legislative Decree 10/2026)</value>
   </data>
   <data name="RF12" xml:space="preserve">
-    <value>Farmhouse accommodation/restaurants (Art. 5, section 2, Italian law 413/91)</value>
+    <value>Farmhouse accommodation/restaurants (Art. 5, section 2, Italian Law 413/1991)</value>
   </data>
   <data name="RF13" xml:space="preserve">
-    <value>Door-to-door sales (Art. 25-bis, section 6, Italian Presidential Decree 600/73)</value>
+    <value>Door-to-door sales (Art. 39, section 6, Italian Legislative Decree 33/2025)</value>
   </data>
   <data name="RF14" xml:space="preserve">
-    <value>Resale of used goods, artworks, antiques or collector's items (Art. 36, Italian Decree Law 41/95)</value>
+    <value>Resale of used goods, artworks and antiques (Arts. 143, 147, Italian Legislative Decree 10/2026)</value>
   </data>
   <data name="RF15" xml:space="preserve">
-    <value>Artwork, antiques or collector's items auction agencies (Art. 40-bis, Italian Decree Law 41/95)</value>
+    <value>Used goods auction agencies (Art. 148, Italian Legislative Decree 10/2026)</value>
   </data>
   <data name="RF16" xml:space="preserve">
-    <value>VAT paid in cash by P.A. (Art. 6, section 5, Italian Presidential Decree 633/72)</value>
+    <value>VAT paid in cash by P.A. (Art. 24, section 5, Italian Legislative Decree 10/2026)</value>
   </data>
   <data name="RF17" xml:space="preserve">
-    <value>VAT paid in cash by subjects with business turnover below Euro 200,000 (Art. 7, Italian Decree Law 185/2008)</value>
+    <value>VAT paid in cash (Art. 132, Italian Legislative Decree 10/2026)</value>
   </data>
   <data name="RF18" xml:space="preserve">
     <value>Other</value>
   </data>
   <data name="RF19" xml:space="preserve">
-    <value>Flat-rate tax regime (article1, c. 54-89, L. 190/2014)</value>
+    <value>Flat-rate tax regime (Arts. 232-243, Italian Legislative Decree 117/2026)</value>
   </data>
   <data name="RF20" xml:space="preserve">
     <value>Cross-border VAT exemption regime (EU Directive 2020/285)</value>
+  </data>
+  <data name="RF21" xml:space="preserve">
+    <value>Flat-rate tax regime under Art. 86 of Italian Legislative Decree no. 117 of 3 July 2017</value>
   </data>
 </root>

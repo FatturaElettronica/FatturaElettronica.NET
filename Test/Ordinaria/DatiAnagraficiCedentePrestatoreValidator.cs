@@ -103,5 +103,12 @@ namespace FatturaElettronica.Test.Ordinaria
         {
             AssertOnlyAcceptsTableValues<RegimeFiscale>(x => x.RegimeFiscale);
         }
+
+        [TestMethod]
+        public void RegimeFiscaleAcceptsRF21()
+        {
+            Challenge.RegimeFiscale = "RF21";
+            Validator.TestValidate(Challenge).ShouldNotHaveValidationErrorFor(x => x.RegimeFiscale);
+        }
     }
 }

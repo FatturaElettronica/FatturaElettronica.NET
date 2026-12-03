@@ -15,57 +15,60 @@
     <value>Ordentlich</value>
   </data>
   <data name="RF02" xml:space="preserve">
-    <value>Minimale Steuerzahler (Art.1, Abs.96-117, L. 244/07)</value>
+    <value>Minimale Steuerzahler (Art.1, Abs.96-117, L. 244/2007)</value>
   </data>
   <data name="RF04" xml:space="preserve">
-    <value>Landwirtschaft und verwandte Tätigkeiten und Fischerei (Art.34 und 34-bis, DPR 633/72)</value>
+    <value>Landwirtschaftliche Erzeuger; verbundene landwirtschaftliche Tätigkeiten (Art.133 und 135, D.Lgs. 10/2026)</value>
   </data>
   <data name="RF05" xml:space="preserve">
-    <value>Verkauf von Salz und Tabak (Art.74, Abs.1, DPR 633/72)</value>
+    <value>Verkauf von Salz und Tabak (Art.139, Abs.1, Buchst. a), D.Lgs. 10/2026)</value>
   </data>
   <data name="RF06" xml:space="preserve">
-    <value>Streichholzhandel (Art.74, Abs.1, DPR 633/72)</value>
+    <value>Streichholzhandel</value>
   </data>
   <data name="RF07" xml:space="preserve">
-    <value>Verlagswesen (Art.74, Abs.1, DPR 633/72)</value>
+    <value>Verlagswesen (Art.139, Abs.1, Buchst. b), D.Lgs. 10/2026)</value>
   </data>
   <data name="RF08" xml:space="preserve">
-    <value>Verwaltung öffentlicher Telefondienste (Art.74, Abs.1, DPR 633/72)</value>
+    <value>Telefonie/Telekommunikation (Art.139, Abs.1, Buchst. c), D.Lgs. 10/2026)</value>
   </data>
   <data name="RF09" xml:space="preserve">
-    <value>Wiederverkauf von öffentlichen Verkehrs- und Parkdokumenten (Art.74, Abs.1, DPR 633/72)</value>
+    <value>Wiederverkauf von Reise- und Parkdokumenten (Art.139, Abs.1, Buchst. d), D.Lgs. 10/2026)</value>
   </data>
   <data name="RF10" xml:space="preserve">
-    <value>Unterhaltung, Spiele und andere Aktivitäten gemäß der an den DPR 640/72 angehängten Tarifliste (Art.74, Abs.6, DPR 633/72)</value>
+    <value>Unterhaltung, Spiele und andere Aktivitäten (Art.139, Abs.6, D.Lgs. 10/2026)</value>
   </data>
   <data name="RF11" xml:space="preserve">
-    <value>Reise- und Tourismusagenturen (Art.74-ter, DPR 633/72)</value>
+    <value>Reise- und Tourismusagenturen (Art.141, D.Lgs. 10/2026)</value>
   </data>
   <data name="RF12" xml:space="preserve">
-    <value>Agrotourismus (Art.5, Abs.2 L. 413/91)</value>
+    <value>Agrotourismus (Art.5, Abs.2, L. 413/1991)</value>
   </data>
   <data name="RF13" xml:space="preserve">
-    <value>Haustürverkauf (Art.25-bis, Abs.6, DPR 600/73)</value>
+    <value>Haustürverkauf (Art.39, Abs.6, D.Lgs. 33/2025)</value>
   </data>
   <data name="RF14" xml:space="preserve">
-    <value>Wiederverkauf von Gebrauchtwaren, Kunstgegenständen, Antiquitäten oder Sammlerstücken (Art.36, DL 41/95)</value>
+    <value>Wiederverkauf von Gebrauchtwaren, Kunstgegenständen und Antiquitäten (Art.143, 147, D.Lgs. 10/2026)</value>
   </data>
   <data name="RF15" xml:space="preserve">
-    <value>Auktionshäuser für Kunstgegenstände, Antiquitäten oder Sammlerstücke (Art.40-bis, DL 41/95)</value>
+    <value>Auktionshäuser für Gebrauchtwaren (Art.148, D.Lgs. 10/2026)</value>
   </data>
   <data name="RF16" xml:space="preserve">
-    <value>Mehrwertsteuer auf Kassenbasis für öffentliche Verwaltungen (Art.6, Abs.5, DPR 633/72)</value>
+    <value>Mehrwertsteuer auf Kassenbasis für öffentliche Verwaltungen (Art.24, Abs.5, D.Lgs. 10/2026)</value>
   </data>
   <data name="RF17" xml:space="preserve">
-    <value>Mehrwertsteuer auf Kassenbasis (Art.32-bis, DL 83/2012)</value>
+    <value>Mehrwertsteuer auf Kassenbasis (Art.132, D.Lgs. 10/2026)</value>
   </data>
   <data name="RF18" xml:space="preserve">
     <value>Andere</value>
   </data>
   <data name="RF19" xml:space="preserve">
-    <value>Pauschalbesteuerung (Art.1, Abs.54-89, L. 190/2014)</value>
+    <value>Pauschalbesteuerung (Art.232-243, D.Lgs. 117/2026)</value>
   </data>
   <data name="RF20" xml:space="preserve">
     <value>Grenzüberschreitende Mehrwertsteuerbefreiung (EU-Richtlinie 2020/285)</value>
+  </data>
+  <data name="RF21" xml:space="preserve">
+    <value>Pauschalbesteuerung gemäß Art.86 des Gesetzesvertretenden Dekrets Nr. 117 vom 3. Juli 2017</value>
   </data>
 </root>

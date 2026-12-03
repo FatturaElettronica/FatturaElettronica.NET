@@ -158,5 +158,11 @@ namespace FatturaElettronica.Resources {
                 return ResourceManager.GetString("RF20", resourceCulture);
             }
         }
+
+        public static string RF21 {
+            get {
+                return ResourceManager.GetString("RF21", resourceCulture);
+            }
+        }
     }
 }

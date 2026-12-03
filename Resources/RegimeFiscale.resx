@@ -22,57 +22,60 @@
     <value>Ordinario</value>
   </data>
   <data name="RF02" xml:space="preserve">
-    <value>Contribuenti minimi (art.1, c.96-117, L. 244/07 )</value>
+    <value>Contribuenti minimi (art. 1, c.96-117, L. 244/2007)</value>
   </data>
   <data name="RF04" xml:space="preserve">
-    <value>Agricoltura e attività connesse e pesca (artt.34 e 34-bis, DPR 633/72 )</value>
+    <value>Produttori agricoli; attività agricole connesse (Artt. 133 e 135 del D.Lgs. 10/2026)</value>
   </data>
   <data name="RF05" xml:space="preserve">
-    <value>Vendita sali e tabacchi (art.74, c.1, DPR 633/72 )</value>
+    <value>Vendita sali e tabacchi (art. 139, comma 1, lett. a), del D.Lgs. 10/2026)</value>
   </data>
   <data name="RF06" xml:space="preserve">
-    <value>Commercio fiammiferi (art.74, c.1, DPR 633/72 )</value>
+    <value>Commercio fiammiferi</value>
   </data>
   <data name="RF07" xml:space="preserve">
-    <value>Editoria (art.74, c.1, DPR 633/72 )</value>
+    <value>Editoria (Art. 139, comma 1, lett. b), del D.Lgs. 10/2026)</value>
   </data>
   <data name="RF08" xml:space="preserve">
-    <value>Gestione servizi telefonia pubblica (art.74, c.1, DPR 633/72 )</value>
+    <value>Telefonia/telecomunicazioni (Art. 139, comma 1, lett. c), del D.Lgs. 10/2026)</value>
   </data>
   <data name="RF09" xml:space="preserve">
-    <value>Rivendita documenti di trasporto pubblico e di sosta (art.74, c.1, DPR 633/72 )</value>
+    <value>Rivendita documenti di viaggio e sosta (Art. 139, comma 1, lett. d), del D.Lgs. 10/2026)</value>
   </data>
   <data name="RF10" xml:space="preserve">
-    <value>Intrattenimenti, giochi e altre attività di cui all atariffa allegata al DPR 640/72 (art.74, c.6, DPR 633/72 )</value>
+    <value>Intrattenimenti, giochi e altre attività (Art. 139, comma 6, del D.Lgs. 10/2026)</value>
   </data>
   <data name="RF11" xml:space="preserve">
-    <value>Agenzie viaggi e turismo (art.74-ter, DPR 633/72 )</value>
+    <value>Agenzie di viaggio e turismo (Art. 141 del D.Lgs. 10/2026)</value>
   </data>
   <data name="RF12" xml:space="preserve">
-    <value>Agriturismo (art.5, c.2 L. 413/91 )</value>
+    <value>Agriturismo (art. 5, c.2, L. 413/1991)</value>
   </data>
   <data name="RF13" xml:space="preserve">
-    <value>Vendite a domicilio (art.25-bis, c.6, DPR 600/73 )</value>
+    <value>Vendite a domicilio (art. 39, c. 6 D.Lgs. 33/2025)</value>
   </data>
   <data name="RF14" xml:space="preserve">
-    <value>Rivendita beni usati, oggetti d'arte, d'antiquariato o da collezione (art.36, DL 41/95 )</value>
+    <value>Rivendita beni usati, arte e antiquariato (Artt. 143, 147 del D.Lgs. 10/2026)</value>
   </data>
   <data name="RF15" xml:space="preserve">
-    <value>Agenzie di vendite all'asta di oggetti d'arte, antiquariato o da collezione (art.40-bis, DL 41/95 )</value>
+    <value>Agenzie di vendite all'asta beni usati (Art. 148 del D.Lgs. 10/2026)</value>
   </data>
   <data name="RF16" xml:space="preserve">
-    <value>IVA per cassa P.A. (art.6, c.5, DPR 633/72 )</value>
+    <value>IVA per cassa P.A. (Art. 24, comma 5, del D.Lgs. 10/2026)</value>
   </data>
   <data name="RF17" xml:space="preserve">
-    <value>IVA per cassa (art. 32-bis, DL 83/2012)</value>
+    <value>IVA per cassa (Art. 132 del D.Lgs. 10/2026)</value>
   </data>
   <data name="RF18" xml:space="preserve">
     <value>Altro</value>
   </data>
   <data name="RF19" xml:space="preserve">
-    <value>Regime forfettario (art.1, c.54-89, L. 190/2014 )</value>
+    <value>Regime forfetario (Artt. 232-243, D.Lgs. 117/2026)</value>
   </data>
   <data name="RF20" xml:space="preserve">
     <value>Regime transfrontaliero di Franchigia IVA (Direttiva UE 2020/285)</value>
+  </data>
+  <data name="RF21" xml:space="preserve">
+    <value>Regime forfetario di cui all'art. 86 del Decreto Legislativo n. 117 del 3 luglio 2017</value>
   </data>
 </root>

@@ -2,6 +2,9 @@
 
 ## In Development
 
+- new: supporto per le specifiche tecniche v1.10 (utilizzabili dall'11 gennaio 2027): nuovo regime fiscale RF21 (regime forfetario art. 86 D.Lgs. 117/2017).
+- chore: descrizioni dei regimi fiscali aggiornate ai riferimenti normativi delle specifiche v1.10 (D.Lgs. 10/2026, D.Lgs. 33/2025, D.Lgs. 117/2026).
+
 ## Stable
 
 ### v 4.0.9
