@@ -2,9 +2,13 @@
 
 ## In Development
 
-- fix: le tabelle (`Tabelle.*.List`) sono ordinate per codice. Prima seguivano l'ordine interno del `ResourceSet`, non quello del file: per esempio RF21 compariva prima di RF20.
-
 ## Stable
+
+### v 4.1.1
+
+Released on December 3, 2026
+
+- fix: le tabelle (`Tabelle.*.List`) sono ordinate per codice. Prima seguivano l'ordine interno del `ResourceSet`, non quello del file: per esempio RF21 compariva prima di RF20.
 
 ### v 4.1.0
 
