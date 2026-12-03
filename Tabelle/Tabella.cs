@@ -67,7 +67,12 @@ namespace FatturaElettronica.Tabelle
                 index++;
             }
 
-            return resourcesArray;
+            // Il ResourceSet si enumera nell'ordine della sua tabella hash, non in quello del
+            // file .resx: senza ordinare, ad esempio, RF21 compariva prima di RF20.
+            return resourcesArray
+                .Where(x => x is not null)
+                .OrderBy(x => x.Codice, StringComparer.Ordinal)
+                .ToArray();
         }
 
         public override Tabella[] List => _lazyList.Value;

@@ -2,6 +2,8 @@
 
 ## In Development
 
+- fix: le tabelle (`Tabelle.*.List`) sono ordinate per codice. Prima seguivano l'ordine interno del `ResourceSet`, non quello del file: per esempio RF21 compariva prima di RF20.
+
 ## Stable
 
 ### v 4.1.0
