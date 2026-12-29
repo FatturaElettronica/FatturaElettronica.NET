@@ -70,6 +70,12 @@ namespace FatturaElettronica.Extensions.Resources {
             }
         }
         
+        public static string NotAnInvoice {
+            get {
+                return ResourceManager.GetString("NotAnInvoice", resourceCulture);
+            }
+        }
+        
         public static string PfxIsMissing {
             get {
                 return ResourceManager.GetString("PfxIsMissing", resourceCulture);

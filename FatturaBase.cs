@@ -68,6 +68,9 @@ namespace FatturaElettronica
                 {
                 }
 
+                if (r.EOF)
+                    throw new NotAnInvoiceException();
+
                 var att = r.GetAttribute("versione");
 
                 if (att == FormatoTrasmissione.Semplificata)

@@ -1,6 +1,7 @@
 ﻿using System;
 using System.IO;
 using System.Net.NetworkInformation;
+using System.Text;
 using System.Xml;
 using FatturaElettronica.Defaults;
 using FatturaElettronica.Extensions;
@@ -127,6 +128,51 @@ namespace FatturaElettronica.Test
         {
             var f = DeserializeAny("Samples/IT02182030391_32.windows-1252.xml");
             Assert.AreEqual(FormatoTrasmissione.Privati, f.GetFormatoTrasmissione());
+        }
+
+        [TestMethod]
+        public void DeserializeFileMetadatiThrows()
+        {
+            const string xml = """
+                <?xml version="1.0" encoding="UTF-8"?>
+                <ns2:FileMetadati xmlns:ns2="http://www.fatturapa.gov.it/sdi/messaggi/v1.0" versione="1.0">
+                  <IdentificativoSdI>12345678901</IdentificativoSdI>
+                  <NomeFile>IT01234567890_00001.xml</NomeFile>
+                  <Hash>abc</Hash>
+                  <CodiceDestinatario>0000000</CodiceDestinatario>
+                  <Formato>FPR12</Formato>
+                  <TentativiInvio>1</TentativiInvio>
+                  <MessageId>1</MessageId>
+                </ns2:FileMetadati>
+                """;
+            AssertNotAnInvoice(xml);
+        }
+
+        [TestMethod]
+        public void DeserializeRicevutaConsegnaThrows()
+        {
+            const string xml = """
+                <?xml version="1.0" encoding="UTF-8"?>
+                <ns3:RicevutaConsegna xmlns:ns3="http://www.fatturapa.gov.it/sdi/messaggi/v1.0" versione="1.0">
+                  <IdentificativoSdI>12345678901</IdentificativoSdI>
+                  <NomeFile>IT01234567890_00001.xml</NomeFile>
+                  <Hash>abc</Hash>
+                  <DataOraRicezione>2026-12-01T10:00:00.000+01:00</DataOraRicezione>
+                  <DataOraConsegna>2026-12-01T10:05:00.000+01:00</DataOraConsegna>
+                  <Destinatario>
+                    <Codice>0000000</Codice>
+                    <Descrizione>Destinatario</Descrizione>
+                  </Destinatario>
+                  <MessageId>1</MessageId>
+                </ns3:RicevutaConsegna>
+                """;
+            AssertNotAnInvoice(xml);
+        }
+
+        private static void AssertNotAnInvoice(string xml)
+        {
+            using var stream = new MemoryStream(Encoding.UTF8.GetBytes(xml));
+            Assert.ThrowsException<NotAnInvoiceException>(() => FatturaBase.CreateInstanceFromXml(stream));
         }
 
         private FatturaBase DeserializeAny(string fileName)
