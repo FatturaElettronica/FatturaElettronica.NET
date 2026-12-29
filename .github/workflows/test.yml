@@ -14,7 +14,9 @@ jobs:
     runs-on: ${{ matrix.os }}
     strategy:
       matrix:
-        os: [ubuntu-latest, macOS-latest, windows-latest]
+        # macOS tolto da dicembre 2026: i runner hosted sono saturi e i job vengono
+        # annullati dopo 15 minuti di coda (community discussion #211885).
+        os: [ubuntu-latest, windows-latest]
 
     steps:
     - uses: actions/checkout@v5
