@@ -2,11 +2,15 @@
 
 ## In Development
 
+## Stable
+
+### v 4.1.2
+
+Released on December 29, 2026
+
 - fix: `FatturaBase.CreateInstanceFromXml` solleva `NotAnInvoiceException` (derivata da `FormatException`) se l'XML non contiene una fattura elettronica (ad esempio file metadati o ricevute dello SdI), invece di restituire una `FatturaOrdinaria` vuota ([#446][446]).
 
 [446]: https://github.com/FatturaElettronica/FatturaElettronica.NET/issues/446
-
-## Stable
 
 ### v 4.1.1
 
