@@ -20,6 +20,8 @@ namespace FatturaElettronica.Validators
                 .ScalePrecision8DecimalType();
             RuleFor(x => x.Percentuale)
                 .ScalePrecisionPercentualeDecimalType();
+            RuleFor(x => x.Percentuale)
+                .InclusiveBetween(0, 100);
         }
     }
 }

@@ -92,6 +92,12 @@ namespace FatturaElettronica.Test.Ordinaria
         }
 
         [TestMethod]
+        public void AliquotaIVAMustBeBetween0And100()
+        {
+            AssertRateRange(x => x.AliquotaIVA);
+        }
+
+        [TestMethod]
         public void SpeseAccessorie()
         {
             AssertDecimalType(x => x.SpeseAccessorie, 2, 13);

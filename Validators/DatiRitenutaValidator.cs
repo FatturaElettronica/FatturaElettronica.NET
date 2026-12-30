@@ -15,6 +15,8 @@ namespace FatturaElettronica.Validators
             RuleFor(x => x.CausalePagamento)
                 .NotEmpty()
                 .SetValidator(new IsValidValidator<DatiRitenuta, string, CausalePagamento>());
+            RuleFor(x => x.AliquotaRitenuta)
+                .InclusiveBetween(0, 100);
             RuleFor(x => x.ImportoRitenuta)
                 .ScalePrecision2DecimalType();
         }

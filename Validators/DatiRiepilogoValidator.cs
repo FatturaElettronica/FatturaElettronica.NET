@@ -12,6 +12,8 @@ namespace FatturaElettronica.Validators
     {
         public DatiRiepilogoValidator()
         {
+            RuleFor(x => x.AliquotaIVA)
+                .InclusiveBetween(0, 100);
             RuleFor(x => x.Natura)
                 .SetValidator(new IsValidValidator<DatiRiepilogo, string, Natura>())
                 .When(x => !string.IsNullOrEmpty(x.Natura));

@@ -81,6 +81,18 @@ namespace FatturaElettronica.Test.Ordinaria
         }
         
         [TestMethod]
+        public void AlCassaMustBeBetween0And100()
+        {
+            AssertRateRange(x => x.AlCassa);
+        }
+
+        [TestMethod]
+        public void AliquotaIVAMustBeBetween0And100()
+        {
+            AssertRateRange(x => x.AliquotaIVA);
+        }
+
+        [TestMethod]
         public void ImponibileCassa()
         {
             AssertDecimalType(x => x.ImponibileCassa, 2, 13);

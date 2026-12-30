@@ -52,7 +52,18 @@ namespace FatturaElettronica.Test.Common
         [TestMethod]
         public void Percentuale()
         {
-            AssertDecimalType(x => x.Percentuale, 2, 6);
+            foreach (var percentuale in new decimal?[] { null, 0, 0.01m, 99.99m, 100 })
+            {
+                Challenge.Percentuale = percentuale;
+                Validator.TestValidate(Challenge).ShouldNotHaveValidationErrorFor(x => x.Percentuale);
+            }
+
+            // RateType ammette valori tra 0 e 100, con due decimali (#448).
+            foreach (var percentuale in new decimal?[] { -0.01m, 0.001m, 100.01m, 140 })
+            {
+                Challenge.Percentuale = percentuale;
+                Validator.TestValidate(Challenge).ShouldHaveValidationErrorFor(x => x.Percentuale);
+            }
         }
     }
 }

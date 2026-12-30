@@ -13,11 +13,13 @@ namespace FatturaElettronica.Validators
                 .NotEmpty()
                 .SetValidator(new IsValidValidator<DatiCassaPrevidenziale, string, TipoCassa>());
             RuleFor(x => x.AlCassa)
-                .NotNull();
+                .NotNull()
+                .InclusiveBetween(0, 100);
             RuleFor(x => x.ImportoContributoCassa)
                 .NotNull();
             RuleFor(x => x.AliquotaIVA)
-                .NotNull();
+                .NotNull()
+                .InclusiveBetween(0, 100);
             RuleFor(x => x.Ritenuta)
                 .Equal("SI")
                 .When(x => !string.IsNullOrEmpty(x.Ritenuta));

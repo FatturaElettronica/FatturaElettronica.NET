@@ -240,6 +240,25 @@ namespace FatturaElettronica.Test
             return (PropertyInfo)expr.Member;
         }
 
+        /// <summary>
+        /// Verifica che la proprietà accetti solo valori tra 0 e 100 (RateType).
+        /// </summary>
+        protected void AssertRateRange(Expression<Func<TClass, decimal>> outExpr)
+        {
+            var prop = GetProperty(outExpr);
+            foreach (var value in new[] { 0, 0.01m, 99.99m, 100 })
+            {
+                prop.SetValue(Challenge, value);
+                Validator.TestValidate(Challenge).ShouldNotHaveValidationErrorFor(outExpr);
+            }
+
+            foreach (var value in new[] { -0.01m, 100.01m, 140 })
+            {
+                prop.SetValue(Challenge, value);
+                Validator.TestValidate(Challenge).ShouldHaveValidationErrorFor(outExpr);
+            }
+        }
+
         protected void AssertDecimalType(Expression<Func<TClass, decimal?>> outExpr, int scale, int precision)
         {
             var maxValue = (decimal)Math.Pow(10, precision - scale) - 1;

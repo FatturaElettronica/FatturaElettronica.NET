@@ -51,6 +51,12 @@ namespace FatturaElettronica.Test.Ordinaria
         }
         
         [TestMethod]
+        public void AliquotaRitenutaMustBeBetween0And100()
+        {
+            AssertRateRange(x => x.AliquotaRitenuta);
+        }
+
+        [TestMethod]
         public void ImponibileImporto()
         {
             AssertDecimalType(x => x.ImportoRitenuta, 2, 13);
