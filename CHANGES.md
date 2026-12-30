@@ -2,12 +2,16 @@
 
 ## In Development
 
+## Stable
+
+### v 4.1.3
+
+Released on December 30, 2026
+
 - fix: `ScontoMaggiorazione.Percentuale`, `DatiRiepilogo.AliquotaIVA`, `DatiCassaPrevidenziale.AlCassa`, `DatiCassaPrevidenziale.AliquotaIVA` e `DatiRitenuta.AliquotaRitenuta` accettano solo valori tra 0 e 100. Prima un valore superiore a 100 superava la convalida e la fattura era scartata dallo SdI con errore 00200 ([#448][448]).
 - fix: nella fattura semplificata `DatiIVA.Aliquota` accetta solo valori tra 0 e 100 anche quando `Imposta` è valorizzata ([#448][448]).
 
 [448]: https://github.com/FatturaElettronica/FatturaElettronica.NET/issues/448
-
-## Stable
 
 ### v 4.1.2
 
