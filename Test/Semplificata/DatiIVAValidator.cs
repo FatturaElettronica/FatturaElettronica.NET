@@ -42,5 +42,22 @@ namespace FatturaElettronica.Test.Semplificata
             result = Validator.TestValidate(Challenge);
             result.ShouldNotHaveValidationErrorFor(x => x.Aliquota);
         }
+
+        [TestMethod]
+        public void AliquotaMustBeBetween0And100WhenImpostaIsSet()
+        {
+            Challenge.Imposta = 1;
+            foreach (var aliquota in new decimal?[] { null, 0, 100 })
+            {
+                Challenge.Aliquota = aliquota;
+                Validator.TestValidate(Challenge).ShouldNotHaveValidationErrorFor(x => x.Aliquota);
+            }
+
+            foreach (var aliquota in new decimal?[] { -0.01m, 100.01m, 140 })
+            {
+                Challenge.Aliquota = aliquota;
+                Validator.TestValidate(Challenge).ShouldHaveValidationErrorFor(x => x.Aliquota);
+            }
+        }
     }
 }
