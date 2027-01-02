@@ -255,5 +255,8 @@ namespace DemoApp
 ## Limitazioni
 
 In convalida non sono supportati gli errori di tipo `3xx` in quanto risultato dei riscontri fatti da PA sui propri server.
-In lettura di file firmati, non è possibile leggere con successo file la cui firma digitale o il contenuto siano stati alterati, e si riceverà un SignatureException, 
-indipendentemente dall'impostazione del parametro validate nei metodi ReadXMLSigned e CreateInstanceFromXml
+
+In lettura di file firmati, la firma digitale è verificata solo quando il parametro `validateSignature` è `true`. 
+È il valore predefinito per `ReadXmlSigned` e `ReadXmlSignedBase64`, mentre per `CreateInstanceFromXml` il valore predefinito è `false`. 
+Con `validateSignature: false` un file il cui contenuto è stato alterato può essere letto senza errori. 
+La verifica riguarda solo l'integrità della firma, non l'attendibilità del certificato.

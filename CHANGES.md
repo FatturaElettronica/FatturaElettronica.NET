@@ -2,6 +2,8 @@
 
 ## In Development
 
+- docs: il tutorial chiarisce che la firma dei file P7M è verificata solo con `validateSignature: true`. Prima affermava che un file alterato sollevasse sempre `SignatureException`.
+
 ## Stable
 
 ### v 4.1.3
